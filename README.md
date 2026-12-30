@@ -15,16 +15,11 @@ The iPhone and development computer must be on the same Wi-Fi network. Start the
 
 ## Deploy with Vercel
 
-1. Sign in to [Vercel](https://vercel.com/new).
-2. Choose **a folder to deploy** and select this project folder: `referenced-chatgpt-conversation-this-is-an` (the folder containing `package.json`, `index.html`, and `vercel.json`).
-3. Vercel should use the Vite preset, run `npm run build`, and publish `dist/`. Those settings are also in `vercel.json`.
-4. Wait for the build to finish, then open the deployment URL Vercel shows. Test the launch screen and touch controls before sharing that URL.
-
-The folder upload sends the project source to Vercel. This workspace does not have a Git remote, so later updates require another folder deployment unless you connect a repository.
+Vercel is connected to `designwithjung/airplane_game`. Push commits to `main` to trigger a deployment. Vercel runs `npm run build` and publishes `dist/`, as configured in `vercel.json`.
 
 ## Controls
 
-- Grip the launch button, drag downward until the sling is charged, then release. A tap without a pull does not launch.
+- Drag the aircraft downward in the open sky and release to slingshot. Or drag the launch button downward and release; a tap alone does not launch.
 - Use the UP and DOWN controls to trade airspeed for altitude.
 - Use BANK controls to carve and line up with the glowing relic rings.
 - The hangar spends collected relics on engine, wing, and stability upgrades.
