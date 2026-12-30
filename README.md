@@ -24,10 +24,10 @@ The folder upload sends the project source to Vercel. This workspace does not ha
 
 ## Controls
 
-- Drag downward on the opening scene or hold the launch button and release to slingshot.
+- Grip the launch button, drag downward until the sling is charged, then release. A tap without a pull does not launch.
 - Use the UP and DOWN controls to trade airspeed for altitude.
 - Use BANK controls to carve and line up with the glowing relic rings.
 - The hangar spends collected relics on engine, wing, and stability upgrades.
-- Keyboard testing: WASD or arrow keys; Space launches.
+- Keyboard testing: WASD or arrow keys; Space or Enter gives a full-strength launch.
 
 Runs, relic balance, and best distance are saved in browser storage.
