@@ -24,5 +24,6 @@ Vercel is connected to `designwithjung/airplane_game`. Push commits to `main` to
 - Use BANK controls to carve and line up with the glowing relic rings.
 - The hangar spends collected relics on engine, wing, and stability upgrades.
 - Keyboard testing: WASD or arrow keys; Space or Enter gives a full-strength launch.
+- Runs end only after touchdown and a complete rollout to a stop. Aircraft upgrades persist between runs.
 
 Runs, relic balance, and best distance are saved in browser storage.
